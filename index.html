@@ -2,85 +2,238 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ZFX Gaming — Mobile games &amp; original casino table games</title>
-<meta name="description" content="ZFX Gaming LLC, Las Vegas, NV. Home of Flock Five (coming soon to iPhone and Android) and the original casino table games Ultimate 2 Card War and Double Joker Pai Gow Poker.">
-<meta name="theme-color" content="#ffffff">
+<script>
+/* Root for this project site and for zfxgames.com. Relative URLs use it, including the 404. */
+document.write('<base href="' + ((location.pathname === "/zfxgames-site" || location.pathname.indexOf("/zfxgames-site/") === 0) ? "/zfxgames-site/" : "/") + '">');
+</script>
+<title>ZFX Gaming — Games from Las Vegas</title>
+<meta name="description" content="ZFX Gaming LLC, Las Vegas. Mobile games, including Flock Five (rated 18+), and the casino table games Ultimate 2 Card War and Double Joker Pai Gow Poker.">
+<meta name="theme-color" content="#f6f3ef">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://zyxnfryx.github.io/zfxgames-site/">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:title" content="ZFX Gaming">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZFX Gaming">
+<meta property="og:title" content="ZFX Gaming — Games from Las Vegas">
+<meta property="og:description" content="ZFX Gaming LLC, Las Vegas. Mobile games, including Flock Five (rated 18+), and the casino table games Ultimate 2 Card War and Double Joker Pai Gow Poker.">
+<meta property="og:url" content="https://zyxnfryx.github.io/zfxgames-site/">
 <meta property="og:image" content="https://zyxnfryx.github.io/zfxgames-site/img/zfx-logo.png">
+<meta property="og:image:alt" content="ZFX Gaming logo">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="427">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ZFX Gaming — Games from Las Vegas">
+<meta name="twitter:description" content="ZFX Gaming LLC, Las Vegas. Mobile games, including Flock Five (rated 18+), and the casino table games Ultimate 2 Card War and Double Joker Pai Gow Poker.">
+<meta name="twitter:image" content="https://zyxnfryx.github.io/zfxgames-site/img/zfx-logo.png">
+<meta name="twitter:image:alt" content="ZFX Gaming logo">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "ZFX Gaming LLC",
+  "url": "https://zyxnfryx.github.io/zfxgames-site/",
+  "logo": "https://zyxnfryx.github.io/zfxgames-site/img/zfx-logo.png",
+  "email": "bz@zfxgames.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Las Vegas",
+    "addressRegion": "NV",
+    "addressCountry": "US"
+  }
+}
+</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+
 <header class="nav">
-  <a class="brand" href="#top" aria-label="ZFX Gaming home"><img src="favicon.png" alt="" width="28" height="28"> ZFX Gaming</a>
-  <nav><a href="#mobile">Mobile</a><a href="#table">Table Games</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="brand" href="./">
+    <img src="favicon.png" alt="" width="28" height="28">
+    <span>ZFX Gaming</span>
+  </a>
+  <nav aria-label="Primary">
+    <a href="#mobile">Mobile</a>
+    <a href="#table">Table Games</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
 
-<main id="top">
-<section class="hero">
-  <div class="logo-wrap">
-    <picture><source srcset="img/zfx-logo.webp" type="image/webp"><img src="img/zfx-logo.png" alt="ZFX Gaming logo" width="1000" height="427"></picture>
-    <span class="sparkle" aria-hidden="true"></span>
-  </div>
-  <p class="tag">Original games, from the casino floor to your pocket.</p>
-  <p class="sub">Las Vegas, Nevada</p>
-</section>
+<main id="main">
+  <section class="hero" id="top">
+    <h1 class="logo-wrap">
+      <picture>
+        <source srcset="img/zfx-logo.webp" type="image/webp">
+        <img src="img/zfx-logo.png" alt="ZFX Gaming" width="1000" height="427">
+      </picture>
+    </h1>
+    <p class="tag">Games from Las Vegas</p>
+    <p class="sub">ZFX Gaming LLC · Las Vegas, Nevada</p>
+  </section>
 
-<section id="mobile" class="sec">
-  <h2>Mobile Games</h2>
-  <article class="card feature">
-    <div>
-      <span class="badge">Coming soon</span>
-      <h3>Flock Five</h3>
-      <p class="meta">iPhone &amp; Android</p>
-      <p>A cozy hummingbird branch-sorting puzzle game. Sort the flock across painterly, seasonal gardens.</p>
-      <p class="links"><a class="btn" href="https://zyxnfryx.github.io/zfx-legal/flock-five-support.html">Support</a><a class="btn ghost" href="https://zyxnfryx.github.io/zfx-legal/flock-five-privacy.html">Privacy Policy</a></p>
+  <section class="sec" id="mobile">
+    <h2>Mobile Games</h2>
+    <p class="lead">Phone apps from the studio. A play link is shown only when it is live.</p>
+    <div class="grid">
+
+      <article class="card">
+        <p class="status">
+          <span class="badge rating">Rated 18+</span>
+          <span class="badge beta">Beta</span>
+        </p>
+        <h3>Flock Five</h3>
+        <p class="meta">Hummingbird branch-sorting puzzle</p>
+        <p>Sort the flock across painterly, seasonal gardens. Rated 18+.</p>
+        <div class="card-foot">
+          <p class="links">
+            <a class="btn" href="https://testflight.apple.com/join/HXj3z253">TestFlight beta</a>
+            <a class="btn ghost" href="https://zyxnfryx.github.io/zfx-legal/flock-five-support.html">Support</a>
+          </p>
+          <p class="fine">
+            <a href="https://zyxnfryx.github.io/zfx-legal/flock-five-privacy.html">Privacy</a>
+            <a href="https://zyxnfryx.github.io/zfx-legal/flock-five-data-deletion.html">Data deletion</a>
+          </p>
+          <p class="tbd">App Store and Google Play — <span class="nowrap">Coming soon</span></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <p class="status"><span class="badge soon">Coming soon</span></p>
+        <h3>Crumbs</h3>
+        <p class="meta">Microgame collection</p>
+        <p>Short, rapid-fire microgames.</p>
+        <div class="card-foot">
+          <p class="fine">
+            <a href="https://zyxnfryx.github.io/zfx-legal/crumbs-privacy.html">Privacy</a>
+            <a href="https://zyxnfryx.github.io/zfx-legal/crumbs-data-deletion.html">Data deletion</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="card">
+        <p class="status"><span class="badge soon">Coming soon</span></p>
+        <h3>Lot Loop</h3>
+        <p class="meta">Car-match puzzle</p>
+        <p>Match and clear cars in a looping lot.</p>
+      </article>
+
+      <article class="card">
+        <p class="status"><span class="badge soon">Coming soon</span></p>
+        <h3>Car Wash / Stress Relief</h3>
+        <p class="meta">Stress-relief wash game</p>
+        <p>A wash-and-scrub stress-relief game.</p>
+        <div class="card-foot">
+          <p class="fine">
+            <a href="https://zyxnfryx.github.io/zfx-legal/stress-relief-privacy.html">Privacy</a>
+            <a href="https://zyxnfryx.github.io/zfx-legal/stress-relief-data-deletion.html">Data deletion</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="card">
+        <p class="status"><span class="badge soon">Coming soon</span></p>
+        <h3>Ca$ino Capitali$t</h3>
+        <p class="meta">Casino-style game</p>
+        <p>A casino-style game from the studio.</p>
+        <div class="card-foot">
+          <p class="fine">
+            <a href="https://zyxnfryx.github.io/zfx-legal/casino-capitalist-privacy.html">Privacy</a>
+            <a href="https://zyxnfryx.github.io/zfx-legal/casino-capitalist-data-deletion.html">Data deletion</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="card">
+        <p class="status"><span class="badge soon">Coming soon</span></p>
+        <h3>Dungeon Duels</h3>
+        <p class="meta">Tactical RPG</p>
+        <p>Tactical RPG duels.</p>
+      </article>
+
     </div>
-  </article>
-</section>
+  </section>
 
-<section id="table" class="sec alt">
-  <h2>Casino Table Games</h2>
-  <p class="lead">Original table game designs by Brandon Zyxnfryx, distributed by INAG.</p>
-  <div class="grid">
-    <article class="card">
-      <h3>Ultimate 2 Card War</h3>
-      <p class="meta">Formerly 21STUD</p>
-      <p>A 2-card game where players win by having a higher 2-card total than the dealer, or by matching cards. A “21” or a pair of Aces always pays 3:2. Optional bonus bets pay when the player is dealt a pair, or when the player’s cards match a revealed dealer card.</p>
-      <p class="quote">“No hits, no splits… two cards — that’s it!”</p>
-      <p class="links"><a class="btn" href="https://www.inag11.com/war-style-games">Licensing &amp; details via INAG</a><a class="small" href="https://www.inag11.com/black-jack-style-games-21-stud">21STUD rules &amp; demo</a></p>
-    </article>
-    <article class="card">
-      <h3>Double Joker Pai Gow Poker</h3>
-      <p class="meta">Pai Gow Poker variation</p>
-      <p>Played with a 54-card deck containing two Jokers. The dealer must have a pair to qualify and sets their hand exposed before the player, and a dealer hand of Four of a Kind or better can trigger a Premium Bonus. Two optional side bets: the Big Hand Bonus and the Joker Bonus.</p>
-      <p class="links"><a class="btn" href="https://www.inag11.com/double-joker-pai-gow-poker">Licensing &amp; details via INAG</a></p>
-    </article>
-  </div>
-</section>
+  <section class="sec alt" id="table">
+    <h2>Casino Table Games</h2>
+    <p class="lead">Original table game designs by Brandon Zyxnfryx, distributed by INAG.</p>
+    <div class="grid">
+      <article class="card">
+        <h3>Ultimate 2 Card War</h3>
+        <p class="meta">Formerly 21STUD</p>
+        <p>A 2-card game where players win by having a higher 2-card total than the dealer, or by matching cards. A “21” or a pair of Aces always pays 3:2. Optional bonus bets pay when the player is dealt a pair, or when the player’s cards match a revealed dealer card.</p>
+        <p class="quote">“No hits, no splits… two cards — that’s it!”</p>
+        <div class="card-foot">
+          <p class="links">
+            <a class="btn" href="https://www.inag11.com/war-style-games">Licensing &amp; details via INAG</a>
+            <a class="small" href="https://www.inag11.com/black-jack-style-games-21-stud">21STUD rules &amp; demo</a>
+          </p>
+        </div>
+      </article>
+      <article class="card">
+        <h3>Double Joker Pai Gow Poker</h3>
+        <p class="meta">Pai Gow Poker variation</p>
+        <p>Played with a 54-card deck containing two Jokers. The dealer must have a pair to qualify and sets their hand exposed before the player, and a dealer hand of Four of a Kind or better can trigger a Premium Bonus. Two optional side bets: the Big Hand Bonus and the Joker Bonus.</p>
+        <div class="card-foot">
+          <p class="links">
+            <a class="btn" href="https://www.inag11.com/double-joker-pai-gow-poker">Licensing &amp; details via INAG</a>
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
 
-<section id="about" class="sec">
-  <h2>About</h2>
-  <div class="about">
-    <p>ZFX Gaming LLC is the independent studio of Las Vegas game designer Brandon Zyxnfryx. Brandon’s background is in game design for the casino gaming industry, where he created original table games including Ultimate 2 Card War and Double Joker Pai Gow Poker. Today he also builds mobile games, starting with Flock Five.</p>
-    <figure class="spotted">
-      <img src="img/zfx-jeep.jpg" alt="Lime-green Jeep Renegade with ZFX Gaming and zfxgames.com decals" width="900" height="675" loading="lazy">
-      <figcaption>Spotted around town 🚙</figcaption>
-    </figure>
-  </div>
-</section>
+  <section class="sec" id="about">
+    <h2>About</h2>
+    <div class="about">
+      <div>
+        <p>ZFX Gaming LLC is the Las Vegas studio of game designer Brandon Zyxnfryx. The studio makes mobile games and original casino table games.</p>
+        <p>Ultimate 2 Card War and Double Joker Pai Gow Poker are original table games distributed by INAG. Questions about licensing, a game, or the studio go to <a href="mailto:bz@zfxgames.com">bz@zfxgames.com</a>.</p>
+      </div>
+      <figure class="spotted">
+        <img src="img/zfx-jeep.jpg" alt="Lime-green Jeep Renegade with ZFX Gaming and zfxgames.com decals" width="900" height="675" loading="lazy">
+        <figcaption>Spotted around town</figcaption>
+      </figure>
+    </div>
+  </section>
 
-<section id="contact" class="sec alt center">
-  <h2>Contact</h2>
-  <p>Licensing, press, or just saying hi:</p>
-  <p><a class="btn big" href="mailto:bz@zfxgames.com">bz@zfxgames.com</a></p>
-</section>
+  <section class="sec center" id="contact">
+    <h2>Contact</h2>
+    <p>Licensing, press, or just saying hi.</p>
+    <p><a class="btn big" href="mailto:bz@zfxgames.com">bz@zfxgames.com</a></p>
+  </section>
 </main>
 
-<footer>© <span id="y">2026</span> ZFX Gaming LLC · Las Vegas, NV · <a href="https://zyxnfryx.github.io/zfx-legal/flock-five-privacy.html">Flock Five Privacy</a></footer>
-<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+<footer>
+  <p>© <span id="y">2026</span> ZFX Gaming LLC · Las Vegas, Nevada</p>
+  <p><a href="mailto:bz@zfxgames.com">bz@zfxgames.com</a></p>
+  <nav class="legal" aria-label="Legal">
+    <p><a href="https://zyxnfryx.github.io/zfx-legal/">All legal pages</a></p>
+    <ul>
+      <li>Flock Five
+        <a href="https://zyxnfryx.github.io/zfx-legal/flock-five-privacy.html">Privacy</a>
+        <a href="https://zyxnfryx.github.io/zfx-legal/flock-five-data-deletion.html">Data deletion</a>
+        <a href="https://zyxnfryx.github.io/zfx-legal/flock-five-support.html">Support</a>
+      </li>
+      <li>Crumbs
+        <a href="https://zyxnfryx.github.io/zfx-legal/crumbs-privacy.html">Privacy</a>
+        <a href="https://zyxnfryx.github.io/zfx-legal/crumbs-data-deletion.html">Data deletion</a>
+      </li>
+      <li>Stress Relief: Car Wash
+        <a href="https://zyxnfryx.github.io/zfx-legal/stress-relief-privacy.html">Privacy</a>
+        <a href="https://zyxnfryx.github.io/zfx-legal/stress-relief-data-deletion.html">Data deletion</a>
+      </li>
+      <li>Ca$ino Capitali$t
+        <a href="https://zyxnfryx.github.io/zfx-legal/casino-capitalist-privacy.html">Privacy</a>
+        <a href="https://zyxnfryx.github.io/zfx-legal/casino-capitalist-data-deletion.html">Data deletion</a>
+      </li>
+    </ul>
+  </nav>
+</footer>
+<script>document.getElementById("y").textContent = new Date().getFullYear()</script>
 </body>
 </html>
