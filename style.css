@@ -305,7 +305,7 @@ footer a:hover { color: var(--red); }
   .nav { flex-direction: column; align-items: stretch; gap: 0.15rem; padding: 0.45rem 1rem 0.55rem; }
   .nav nav { justify-content: space-between; gap: 0.15rem 0.65rem; }
   .hero { padding-top: 2.2rem; }
-  html { scroll-padding-top: 8.5rem; }
+  html { scroll-padding-top: 11rem; }
   .sec { padding: 2.4rem 1rem; }
 }
 
