@@ -466,6 +466,21 @@ h2 { font-size: clamp(1.7rem, 3.6vw, 2.25rem); }
 }
 .sec.felt .quote { color: #f0d7a4; }
 
+.trial-note {
+  margin: 1rem 0 0;
+  padding: 0.85rem 1rem;
+  max-width: 42rem;
+  border: 1px solid rgba(226, 196, 138, 0.35);
+  border-radius: 14px;
+  background: rgba(8, 18, 15, 0.28);
+  color: rgba(247, 241, 232, 0.9);
+  font-size: 0.98rem;
+}
+.trial-note a { font-weight: 700; }
+.product-hero .trial-note { margin-top: 1rem; }
+#casino-capitalist { scroll-margin-top: calc(var(--header-h) + 1.25rem); }
+.product-hero .trial-note { max-width: 44rem; }
+
 .card-foot { margin-top: auto; }
 .links, .fine, .tbd { margin: 0; }
 .links { display: flex; flex-wrap: wrap; gap: 0.5rem; }
