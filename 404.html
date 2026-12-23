@@ -4,31 +4,37 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>
-document.write('<base href="' + ((location.pathname === "/zfxgames-site" || location.pathname.indexOf("/zfxgames-site/") === 0) ? "/zfxgames-site/" : "/") + '">');
+(function () {
+  var prefix = (location.pathname === "/zfxgames-site" || location.pathname.indexOf("/zfxgames-site/") === 0) ? "/zfxgames-site/" : "/";
+  document.write('<base href="' + prefix + '">');
+  document.write('<link rel="icon" href="' + prefix + 'favicon.ico" sizes="any">');
+  document.write('<link rel="icon" type="image/png" href="' + prefix + 'favicon.png">');
+  document.write('<link rel="apple-touch-icon" href="' + prefix + 'apple-touch-icon.png">');
+  document.write('<link rel="stylesheet" href="' + prefix + 'style.css">');
+})();
 </script>
 <title>Page not found — ZFX Gaming</title>
 <meta name="description" content="That page is not on the ZFX Gaming site.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#f6f3ef">
+<meta name="theme-color" content="#110d0b">
 <meta name="color-scheme" content="light">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css">
 </head>
 <body class="page-404">
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="nav">
+<header class="site-header">
   <a class="brand" href="./">
-    <img src="favicon.png" alt="" width="28" height="28">
+    <img src="favicon.png" alt="" width="32" height="32">
     <span>ZFX Gaming</span>
   </a>
-  <nav aria-label="Primary">
-    <a href="./#mobile">Mobile</a>
-    <a href="./#kids">Kid-Friendly</a>
-    <a href="./#table">Table Games</a>
-    <a href="./#about">About</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+    <span class="nav-toggle-bars" aria-hidden="true"></span>
+    <span class="visually-hidden">Menu</span>
+  </button>
+  <nav id="site-nav" class="nav-links" aria-label="Primary">
+    <a href="./#mobile">Mobile &amp; Utilities</a>
+    <a href="./#kids">Kid-Friendly Apps</a>
+    <a href="./#table">Casino Table Games</a>
     <a href="./#contact">Contact</a>
   </nav>
 </header>
@@ -37,14 +43,16 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
   <p class="eyebrow">404</p>
   <h1>Page not found</h1>
   <p>That address is not on the ZFX Gaming site.</p>
-  <p><a class="btn" href="./">Back to the studio</a></p>
+  <p><a class="btn gold" href="./">Back to the studio</a></p>
   <p class="fine lone"><a href="mailto:bz@zfxgames.com">bz@zfxgames.com</a></p>
 </main>
 
-<footer>
+<footer class="site-footer">
   <p>© <span id="y">2026</span> ZFX Gaming LLC · Las Vegas, Nevada</p>
   <p><a href="https://zyxnfryx.github.io/zfx-legal/">Legal pages</a></p>
 </footer>
-<script>document.getElementById("y").textContent = new Date().getFullYear()</script>
+<script>
+document.write('<script src="' + ((location.pathname === "/zfxgames-site" || location.pathname.indexOf("/zfxgames-site/") === 0) ? "/zfxgames-site/" : "/") + 'site.js"><\/script>');
+</script>
 </body>
 </html>

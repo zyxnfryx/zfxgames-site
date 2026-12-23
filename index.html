@@ -9,8 +9,8 @@
 document.write('<base href="' + ((location.pathname === "/zfxgames-site" || location.pathname.indexOf("/zfxgames-site/") === 0) ? "/zfxgames-site/" : "/") + '">');
 </script>
 <title>ZFX Gaming — Games from Las Vegas</title>
-<meta name="description" content="ZFX Gaming LLC, Las Vegas. Mobile games, including Flock Five (rated 18+). Kid-friendly apps: Crumbs, Lot Loop, and Car Wash / Stress Relief. Casino table games: Ultimate 2 Card War and Double Joker Pai Gow Poker.">
-<meta name="theme-color" content="#f6f3ef">
+<meta name="description" content="ZFX Gaming LLC, Las Vegas. Mobile games and utilities, including Flock Five (rated 18+). Kid-friendly apps: Crumbs, Lot Loop, Stress Relief: Car Washes and More, and Firefly Link. Casino table games: Ultimate 2 Card War and Double Joker Pai Gow Poker.">
+<meta name="theme-color" content="#110d0b">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://zyxnfryx.github.io/zfxgames-site/">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -19,7 +19,7 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ZFX Gaming">
 <meta property="og:title" content="ZFX Gaming — Games from Las Vegas">
-<meta property="og:description" content="ZFX Gaming LLC, Las Vegas. Mobile games, including Flock Five (rated 18+). Kid-friendly apps: Crumbs, Lot Loop, and Car Wash / Stress Relief. Casino table games: Ultimate 2 Card War and Double Joker Pai Gow Poker.">
+<meta property="og:description" content="ZFX Gaming LLC, Las Vegas. Mobile games and utilities, including Flock Five (rated 18+). Kid-friendly apps: Crumbs, Lot Loop, Stress Relief: Car Washes and More, and Firefly Link. Casino table games: Ultimate 2 Card War and Double Joker Pai Gow Poker.">
 <meta property="og:url" content="https://zyxnfryx.github.io/zfxgames-site/">
 <meta property="og:image" content="https://zyxnfryx.github.io/zfxgames-site/img/zfx-logo.png">
 <meta property="og:image:alt" content="ZFX Gaming logo">
@@ -27,9 +27,11 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
 <meta property="og:image:height" content="427">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ZFX Gaming — Games from Las Vegas">
-<meta name="twitter:description" content="ZFX Gaming LLC, Las Vegas. Mobile games, including Flock Five (rated 18+). Kid-friendly apps: Crumbs, Lot Loop, and Car Wash / Stress Relief. Casino table games: Ultimate 2 Card War and Double Joker Pai Gow Poker.">
+<meta name="twitter:description" content="ZFX Gaming LLC, Las Vegas. Mobile games and utilities, including Flock Five (rated 18+). Kid-friendly apps: Crumbs, Lot Loop, Stress Relief: Car Washes and More, and Firefly Link. Casino table games: Ultimate 2 Card War and Double Joker Pai Gow Poker.">
 <meta name="twitter:image" content="https://zyxnfryx.github.io/zfxgames-site/img/zfx-logo.png">
 <meta name="twitter:image:alt" content="ZFX Gaming logo">
+<link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {
@@ -51,45 +53,69 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="nav">
+<header class="site-header">
   <a class="brand" href="./">
-    <img src="favicon.png" alt="" width="28" height="28">
+    <img src="favicon.png" alt="" width="32" height="32">
     <span>ZFX Gaming</span>
   </a>
-  <nav aria-label="Primary">
-    <a href="#mobile">Mobile</a>
-    <a href="#kids">Kid-Friendly</a>
-    <a href="#table">Table Games</a>
-    <a href="#about">About</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+    <span class="nav-toggle-bars" aria-hidden="true"></span>
+    <span class="visually-hidden">Menu</span>
+  </button>
+  <nav id="site-nav" class="nav-links" aria-label="Primary">
+    <a href="#mobile">Mobile &amp; Utilities</a>
+    <a href="#kids">Kid-Friendly Apps</a>
+    <a href="#table">Casino Table Games</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
 
 <main id="main">
   <section class="hero" id="top">
-    <h1 class="logo-wrap">
-      <picture>
-        <source srcset="img/zfx-logo.webp" type="image/webp">
-        <img src="img/zfx-logo.png" alt="ZFX Gaming" width="1000" height="427">
-      </picture>
-    </h1>
-    <p class="tag">Games from Las Vegas</p>
-    <p class="sub">ZFX Gaming LLC · Las Vegas, Nevada</p>
+    <div class="hero-inner">
+      <p class="eyebrow">Las Vegas studio</p>
+      <h1 class="logo-wrap">
+        <picture>
+          <source srcset="img/zfx-logo.webp" type="image/webp">
+          <img src="img/zfx-logo.png" alt="ZFX Gaming" width="1000" height="427">
+        </picture>
+      </h1>
+      <p class="tag">Games from Las Vegas</p>
+      <p class="sub">ZFX Gaming LLC · Las Vegas, Nevada</p>
+      <p class="hero-lead">Mobile games and utilities, kid-friendly apps, and original casino table games from the studio of Brandon Zyxnfryx.</p>
+      <div class="hero-jumps">
+        <a href="#mobile">Mobile &amp; Utilities</a>
+        <a href="#kids">Kid-Friendly Apps</a>
+        <a href="#table">Casino Table Games</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
   </section>
 
   <section class="sec" id="mobile">
-    <h2>Mobile Games</h2>
-    <p class="lead">Phone apps from the studio. A play link is shown only when it is live.</p>
-    <div class="grid">
+    <div class="sec-head">
+      <p class="kicker">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2" stroke="currentColor" stroke-width="1.7"/><path d="M10 18.5h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        Division
+      </p>
+      <h2>Mobile Games &amp; Utilities</h2>
+      <p class="lead">Five phone apps from the studio. A play link is shown only when it is live.</p>
+    </div>
+    <div class="grid five">
 
       <article class="card">
-        <p class="status">
-          <span class="badge rating">Rated 18+</span>
-          <span class="badge beta">Beta</span>
-        </p>
+        <div class="card-top">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 20c4.5-3.2 7-6.4 7-10.1A4.9 4.9 0 0 0 12 6.2 4.9 4.9 0 0 0 5 9.9C5 13.6 7.5 16.8 12 20Z" stroke="currentColor" stroke-width="1.7"/><path d="M12 6.2V4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </div>
+          <p class="status">
+            <span class="badge rating">Rated 18+</span>
+            <span class="badge beta">Beta</span>
+          </p>
+        </div>
         <h3>Flock Five</h3>
-        <p class="meta">Hummingbird branch-sorting puzzle</p>
-        <p>Sort the flock across painterly, seasonal gardens. Rated 18+.</p>
+        <p class="meta">iPhone portrait hummingbird puzzle · Unity 6.3 LTS</p>
+        <p>Sort the flock across painterly, seasonal gardens. An iPhone portrait hummingbird branch-sorting puzzle. Rated 18+.</p>
         <div class="card-foot">
           <p class="links">
             <a class="btn" href="https://testflight.apple.com/join/HXj3z253">TestFlight beta</a>
@@ -99,15 +125,22 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
             <a href="https://zyxnfryx.github.io/zfx-legal/flock-five-privacy.html">Privacy</a>
             <a href="https://zyxnfryx.github.io/zfx-legal/flock-five-data-deletion.html">Data deletion</a>
           </p>
-          <p class="tbd">App Store and Google Play — <span class="nowrap">Coming soon</span></p>
         </div>
       </article>
 
       <article class="card">
-        <p class="status"><span class="badge soon">Coming soon</span></p>
+        <div class="card-top">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.2" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.7"/><path d="M12 3.8v2.2M12 18v2.2M3.8 12h2.2M18 12h2.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </div>
+          <p class="status">
+            <span class="badge adult">Adult</span>
+            <span class="badge soon">In development</span>
+          </p>
+        </div>
         <h3>Ca$ino Capitali$t</h3>
-        <p class="meta">Casino-style game</p>
-        <p>A casino-style game from the studio.</p>
+        <p class="meta">ZFX casino app · More More More Keno</p>
+        <p>A ZFX casino app with demo credits, featuring More More More Keno. Credits are demo credits only: no real money, no purchases, no cash-out, and no prizes of real-world value.</p>
         <div class="card-foot">
           <p class="fine">
             <a href="https://zyxnfryx.github.io/zfx-legal/casino-capitalist-privacy.html">Privacy</a>
@@ -117,86 +150,220 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
       </article>
 
       <article class="card">
-        <p class="status"><span class="badge soon">Coming soon</span></p>
+        <div class="card-top">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3.5 19 7v5.2c0 4.1-2.8 7.2-7 8.3-4.2-1.1-7-4.2-7-8.3V7l7-3.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.2 12.1 11 14l3.8-4.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <p class="status">
+            <span class="badge mixed">All ages</span>
+            <span class="badge soon">In development</span>
+          </p>
+        </div>
         <h3>Dungeon Duels</h3>
-        <p class="meta">Tactical RPG</p>
-        <p>Tactical RPG duels.</p>
+        <p class="meta">All-ages 3D tactical RPG</p>
+        <p>Set on one map, the Crownless Vale, with 12 original bosses. Story and Versus modes, and no gore.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="4.2" y="5" width="9.2" height="13.2" rx="1.5" stroke="currentColor" stroke-width="1.7"/><rect x="10.6" y="5.8" width="9.2" height="13.2" rx="1.5" stroke="currentColor" stroke-width="1.7"/></svg>
+          </div>
+          <p class="status">
+            <span class="badge soon">Working title</span>
+            <span class="badge soon">In development</span>
+          </p>
+        </div>
+        <h3>Shanghai Rummy</h3>
+        <p class="meta">Native iOS multiplayer card game</p>
+        <p>All 11 classic rounds for 2–6 players, with a custom deck, bots, and Game Center multiplayer.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="7" width="17" height="10.5" rx="1.8" stroke="currentColor" stroke-width="1.7"/><path d="M7 10.2h2.2M11 10.2h2.2M15 10.2h2.2M8.2 13.6h7.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </div>
+          <p class="status">
+            <span class="badge soon">Utility</span>
+            <span class="badge soon">In development</span>
+          </p>
+        </div>
+        <h3>Typewriter Keys</h3>
+        <p class="meta">iPhone and iPad keyboard extension</p>
+        <p>A vintage typewriter custom keyboard extension for iPhone and iPad.</p>
       </article>
 
     </div>
   </section>
 
-  <section class="sec alt" id="kids">
-    <h2>Kid-Friendly Apps</h2>
-    <p class="lead">A play link is shown only when it is live.</p>
-    <div class="grid">
-      <article class="card">
-        <p class="status"><span class="badge soon">Coming soon</span></p>
-        <h3>Crumbs</h3>
-        <p class="meta">Microgame collection</p>
-        <p>Short, rapid-fire microgames.</p>
-        <div class="card-foot">
-          <p class="fine">
-            <a href="https://zyxnfryx.github.io/zfx-legal/crumbs-privacy.html">Privacy</a>
-            <a href="https://zyxnfryx.github.io/zfx-legal/crumbs-data-deletion.html">Data deletion</a>
-          </p>
-        </div>
-      </article>
-      <article class="card">
-        <p class="status"><span class="badge soon">Coming soon</span></p>
-        <h3>Lot Loop</h3>
-        <p class="meta">Car-match puzzle</p>
-        <p>Match and clear cars in a looping lot.</p>
-      </article>
-      <article class="card">
-        <p class="status"><span class="badge soon">Coming soon</span></p>
-        <h3>Car Wash / Stress Relief</h3>
-        <p class="meta">Stress-relief wash game</p>
-        <p>A wash-and-scrub stress-relief game.</p>
-        <div class="card-foot">
-          <p class="fine">
-            <a href="https://zyxnfryx.github.io/zfx-legal/stress-relief-privacy.html">Privacy</a>
-            <a href="https://zyxnfryx.github.io/zfx-legal/stress-relief-data-deletion.html">Data deletion</a>
-          </p>
-        </div>
-      </article>
+  <section class="sec wide alt" id="kids">
+    <div class="sec-inner">
+      <div class="sec-head">
+        <p class="kicker">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4.5 13.7 9h4.8l-3.9 2.9 1.5 4.6L12 13.8 7.9 16.5l1.5-4.6L5.5 9h4.8L12 4.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+          Division
+        </p>
+        <h2>Kid-Friendly Apps</h2>
+        <p class="lead">Four family-friendly games directed to children. A play link is shown only when it is live.</p>
+      </div>
+      <div class="grid four">
+        <article class="card">
+          <div class="card-top">
+            <div class="icon kids" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="8" cy="9" r="1.4" fill="currentColor"/><circle cx="13.5" cy="7.5" r="1.2" fill="currentColor"/><circle cx="16.2" cy="12.2" r="1.5" fill="currentColor"/><circle cx="10.4" cy="13.8" r="1.3" fill="currentColor"/><path d="M6.5 18.5c2.2-2.6 8.8-2.6 11 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </div>
+            <p class="status">
+              <span class="badge kids">Kid-friendly</span>
+              <span class="badge soon">In development</span>
+            </p>
+          </div>
+          <h3>Crumbs</h3>
+          <p class="meta">Microgame collection · Unity 6.3 LTS · child-directed</p>
+          <p>A fast-paced microgame collection with rapid-fire challenges and boss rounds.</p>
+          <div class="card-foot">
+            <p class="fine">
+              <a href="https://zyxnfryx.github.io/zfx-legal/crumbs-privacy.html">Privacy</a>
+              <a href="https://zyxnfryx.github.io/zfx-legal/crumbs-data-deletion.html">Data deletion</a>
+            </p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <div class="icon kids" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="8" width="7" height="5.5" rx="1.2" stroke="currentColor" stroke-width="1.7"/><rect x="13" y="10.5" width="7" height="5.5" rx="1.2" stroke="currentColor" stroke-width="1.7"/><path d="M7.5 16.8h9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </div>
+            <p class="status">
+              <span class="badge kids">Kid-friendly</span>
+              <span class="badge soon">In development</span>
+            </p>
+          </div>
+          <h3>Lot Loop</h3>
+          <p class="meta">Portrait car-matching puzzle · Unity 6.3 LTS</p>
+          <p>A colorful portrait car-matching traffic puzzle. Match and clear cars in a looping lot.</p>
+          <div class="card-foot">
+            <p class="fine">
+              <a href="https://zyxnfryx.github.io/zfx-legal/lot-loop-privacy.html">Privacy</a>
+              <a href="https://zyxnfryx.github.io/zfx-legal/lot-loop-data-deletion.html">Data deletion</a>
+            </p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <div class="icon kids" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 4.2c2.8 3.4 5.8 6.2 5.8 9.3A5.8 5.8 0 0 1 12 19.3a5.8 5.8 0 0 1-5.8-5.8c0-3.1 3-5.9 5.8-9.3Z" stroke="currentColor" stroke-width="1.7"/><path d="M9.4 13.6c.5 1.5 1.6 2.3 2.6 2.3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </div>
+            <p class="status">
+              <span class="badge kids">Kid-friendly</span>
+              <span class="badge soon">In development</span>
+            </p>
+          </div>
+          <h3>Stress Relief: Car Washes and More</h3>
+          <p class="meta">Car Wash / Stress Relief · Unity 6.3 LTS</p>
+          <p>A first-person drive-through car wash experience with phone haptics.</p>
+          <div class="card-foot">
+            <p class="fine">
+              <a href="https://zyxnfryx.github.io/zfx-legal/stress-relief-privacy.html">Privacy</a>
+              <a href="https://zyxnfryx.github.io/zfx-legal/stress-relief-data-deletion.html">Data deletion</a>
+            </p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <div class="icon kids" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="8.2" cy="10" r="1.5" fill="currentColor"/><circle cx="15.6" cy="8.4" r="1.3" fill="currentColor"/><circle cx="12.2" cy="14.2" r="1.6" fill="currentColor"/><path d="M5 18.2c2.4-1.8 11.6-1.8 14 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </div>
+            <p class="status">
+              <span class="badge kids">Kid-friendly</span>
+              <span class="badge soon">Working title</span>
+              <span class="badge soon">In development</span>
+            </p>
+          </div>
+          <h3>Firefly Link</h3>
+          <p class="meta">Meadow connect-and-clear puzzle · Unity 6.3 LTS</p>
+          <p>A summer-evening meadow puzzle for kids. Drag to catch matching fireflies in jars. No lives, no purchases, and no accounts.</p>
+        </article>
+      </div>
     </div>
   </section>
 
-  <section class="sec" id="table">
-    <h2>Casino Table Games</h2>
-    <p class="lead">Original table game designs by Brandon Zyxnfryx, distributed by INAG.</p>
-    <div class="grid">
-      <article class="card">
-        <h3>Ultimate 2 Card War</h3>
-        <p class="meta">Formerly 21STUD</p>
-        <p>A 2-card game where players win by having a higher 2-card total than the dealer, or by matching cards. A “21” or a pair of Aces always pays 3:2. Optional bonus bets pay when the player is dealt a pair, or when the player’s cards match a revealed dealer card.</p>
-        <p class="quote">“No hits, no splits… two cards — that’s it!”</p>
-        <div class="card-foot">
+  <section class="sec wide felt" id="table">
+    <div class="sec-inner">
+      <div class="sec-head">
+        <p class="kicker">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="5" width="10.5" height="14" rx="1.6" stroke="currentColor" stroke-width="1.7"/><rect x="9.5" y="5" width="10.5" height="14" rx="1.6" stroke="currentColor" stroke-width="1.7"/></svg>
+          Division
+        </p>
+        <h2>Casino Table Games</h2>
+        <p class="lead">Original table game designs by Brandon Zyxnfryx, distributed by INAG. Las Vegas casino floor heritage.</p>
+      </div>
+
+      <article class="product">
+        <div class="product-copy">
+          <p class="status">
+            <span class="badge casino">Casino floor</span>
+            <span class="badge casino">Formerly 21STUD</span>
+          </p>
+          <h3>Ultimate 2 Card War</h3>
+          <p class="meta">2-card table game</p>
+          <p>A fast 2-card casino table game blending Blackjack-style totals with Casino War speed. No player decisions after betting. A 21 or a pair of Aces pays 3:2; otherwise a higher 2-card total than the dealer pays even money. Non-Blackjack ties lose to the dealer.</p>
+          <p class="quote">“No hits, no splits… two cards — that’s it!”</p>
           <p class="links">
-            <a class="btn" href="https://www.inag11.com/war-style-games">Licensing &amp; details via INAG</a>
+            <a class="btn gold" href="https://www.inag11.com/war-style-games">Licensing &amp; details via INAG</a>
+            <a class="btn ghost-gold" href="ultimate-2-card-war.html">Game details</a>
+          </p>
+          <p class="fine">
             <a class="small" href="https://www.inag11.com/black-jack-style-games-21-stud">21STUD rules &amp; demo</a>
           </p>
         </div>
+        <div class="product-panel">
+          <div class="icon felt" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3.8" y="5.2" width="9.2" height="13.2" rx="1.5" stroke="currentColor" stroke-width="1.7"/><rect x="11" y="5.6" width="9.2" height="13.2" rx="1.5" stroke="currentColor" stroke-width="1.7"/><path d="M7.2 9.2h2.4M15.4 14.6h2.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </div>
+          <ul class="stat-list">
+            <li><strong>Wagers</strong> Base wager required; optional Match bonus wagers</li>
+            <li><strong>Natural pays</strong> A 21 or a pair of Aces (22) pays 3:2</li>
+            <li><strong>Ties</strong> Non-Blackjack ties lose to the dealer</li>
+          </ul>
+        </div>
       </article>
-      <article class="card">
-        <h3>Double Joker Pai Gow Poker</h3>
-        <p class="meta">Pai Gow Poker variation</p>
-        <p>Played with a 54-card deck containing two Jokers. The dealer must have a pair to qualify and sets their hand exposed before the player, and a dealer hand of Four of a Kind or better can trigger a Premium Bonus. Two optional side bets: the Big Hand Bonus and the Joker Bonus.</p>
-        <div class="card-foot">
-          <p class="links">
-            <a class="btn" href="https://www.inag11.com/double-joker-pai-gow-poker">Licensing &amp; details via INAG</a>
+
+      <article class="product">
+        <div class="product-copy">
+          <p class="status">
+            <span class="badge casino">Casino floor</span>
+            <span class="badge casino">Pai Gow variation</span>
           </p>
+          <h3>Double Joker Pai Gow Poker</h3>
+          <p class="meta">54-card deck with two Jokers</p>
+          <p>Played with a 54-card deck: 52 standard cards plus 2 semi-wild Pai Gow Jokers. Each player and the dealer receive 7 cards, split into a 5-card high hand and a 2-card low hand. The low hand cannot outrank the high hand. Side bets: Big Hand Bonus and Joker Bonus.</p>
+          <p class="links">
+            <a class="btn gold" href="https://www.inag11.com/double-joker-pai-gow-poker">Licensing &amp; details via INAG</a>
+            <a class="btn ghost-gold" href="double-joker-pai-gow-poker.html">Game details</a>
+          </p>
+        </div>
+        <div class="product-panel">
+          <div class="icon felt" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 4.2 14.1 9h5.2l-4.2 3.1 1.6 5.1L12 14.4 7.3 17.2l1.6-5.1L4.7 9h5.2L12 4.2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+          </div>
+          <ul class="stat-list">
+            <li><strong>Deck</strong> 52 cards plus 2 semi-wild Pai Gow Jokers</li>
+            <li><strong>Hands</strong> 7 cards split into 5-card high and 2-card low</li>
+            <li><strong>Dealer</strong> Qualifies with at least a pair or a straight</li>
+          </ul>
         </div>
       </article>
     </div>
   </section>
 
   <section class="sec" id="about">
-    <h2>About</h2>
+    <div class="sec-head">
+      <p class="kicker">Studio</p>
+      <h2>About</h2>
+    </div>
     <div class="about">
       <div>
-        <p>ZFX Gaming LLC is the Las Vegas studio of game designer Brandon Zyxnfryx. The studio makes mobile games and original casino table games.</p>
+        <p>ZFX Gaming LLC is the Las Vegas studio of game designer Brandon Zyxnfryx. The studio makes mobile games and utilities, kid-friendly apps, and original casino table games.</p>
         <p>Ultimate 2 Card War and Double Joker Pai Gow Poker are original table games distributed by INAG. Questions about licensing, a game, or the studio go to <a href="mailto:bz@zfxgames.com">bz@zfxgames.com</a>.</p>
       </div>
       <figure class="spotted">
@@ -207,38 +374,46 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
   </section>
 
   <section class="sec center" id="contact">
-    <h2>Contact</h2>
-    <p>Licensing, press, or just saying hi.</p>
-    <p><a class="btn big" href="mailto:bz@zfxgames.com">bz@zfxgames.com</a></p>
+    <div class="contact-card">
+      <p class="kicker">Contact</p>
+      <h2>Contact</h2>
+      <p class="lead">Licensing, press, or just saying hi. ZFX Gaming LLC · Las Vegas, NV</p>
+      <p><a class="btn big" href="mailto:bz@zfxgames.com">bz@zfxgames.com</a></p>
+    </div>
   </section>
 </main>
 
-<footer>
+<footer class="site-footer">
+  <p class="footer-brand">ZFX Gaming LLC</p>
   <p>© <span id="y">2026</span> ZFX Gaming LLC · Las Vegas, Nevada</p>
   <p><a href="mailto:bz@zfxgames.com">bz@zfxgames.com</a></p>
   <nav class="legal" aria-label="Legal">
     <p><a href="https://zyxnfryx.github.io/zfx-legal/">All legal pages</a></p>
     <ul>
-      <li>Flock Five
+      <li><span>Flock Five</span>
         <a href="https://zyxnfryx.github.io/zfx-legal/flock-five-privacy.html">Privacy</a>
         <a href="https://zyxnfryx.github.io/zfx-legal/flock-five-data-deletion.html">Data deletion</a>
         <a href="https://zyxnfryx.github.io/zfx-legal/flock-five-support.html">Support</a>
       </li>
-      <li>Crumbs
+      <li><span>Crumbs</span>
         <a href="https://zyxnfryx.github.io/zfx-legal/crumbs-privacy.html">Privacy</a>
         <a href="https://zyxnfryx.github.io/zfx-legal/crumbs-data-deletion.html">Data deletion</a>
       </li>
-      <li>Stress Relief: Car Wash
+      <li><span>Lot Loop</span>
+        <a href="https://zyxnfryx.github.io/zfx-legal/lot-loop-privacy.html">Privacy</a>
+        <a href="https://zyxnfryx.github.io/zfx-legal/lot-loop-data-deletion.html">Data deletion</a>
+      </li>
+      <li><span>Stress Relief: Car Washes and More</span>
         <a href="https://zyxnfryx.github.io/zfx-legal/stress-relief-privacy.html">Privacy</a>
         <a href="https://zyxnfryx.github.io/zfx-legal/stress-relief-data-deletion.html">Data deletion</a>
       </li>
-      <li>Ca$ino Capitali$t
+      <li><span>Ca$ino Capitali$t</span>
         <a href="https://zyxnfryx.github.io/zfx-legal/casino-capitalist-privacy.html">Privacy</a>
         <a href="https://zyxnfryx.github.io/zfx-legal/casino-capitalist-data-deletion.html">Data deletion</a>
       </li>
     </ul>
   </nav>
 </footer>
-<script>document.getElementById("y").textContent = new Date().getFullYear()</script>
+<script src="site.js"></script>
 </body>
 </html>
