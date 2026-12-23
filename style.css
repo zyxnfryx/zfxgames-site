@@ -378,9 +378,16 @@ h2 { font-size: clamp(1.7rem, 3.6vw, 2.25rem); }
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
 }
-.grid.two {
+.grid.two,
+.grid.four {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
+.grid.five {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+.grid.five .card { grid-column: span 2; }
+.grid.five .card:nth-child(4),
+.grid.five .card:nth-child(5) { grid-column: span 3; }
 
 .card {
   display: flex;
@@ -652,6 +659,7 @@ a.small {
 }
 .rule-card h2 { font-size: 1.2rem; }
 .rule-card ul { margin: 0 0 1rem; padding-left: 1.15rem; }
+.rule-card.wide-rule { margin: 0 0 1.4rem; }
 .product-body .links { display: flex; flex-wrap: wrap; gap: 0.55rem; }
 .payouts {
   width: 100%;
@@ -730,7 +738,11 @@ body.page-404 main { flex: 1 0 auto; }
 .legal li span { color: rgba(247, 241, 232, 0.58); }
 
 @media (max-width: 980px) {
-  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid,
+  .grid.five { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid.five .card,
+  .grid.five .card:nth-child(4),
+  .grid.five .card:nth-child(5) { grid-column: auto; }
   .product { grid-template-columns: 1fr; }
 }
 
@@ -762,7 +774,9 @@ body.page-404 main { flex: 1 0 auto; }
   .hero { padding: 2.4rem 1rem 2.3rem; }
   .sec { padding: 2.5rem 1rem; }
   .grid,
-  .grid.two { grid-template-columns: 1fr; }
+  .grid.two,
+  .grid.four,
+  .grid.five { grid-template-columns: 1fr; }
   .card-top { align-items: center; }
   .status { justify-content: flex-start; }
   .product { padding: 1.05rem; }

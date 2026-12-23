@@ -8,7 +8,7 @@
 document.write('<base href="' + ((location.pathname === "/zfxgames-site" || location.pathname.indexOf("/zfxgames-site/") === 0) ? "/zfxgames-site/" : "/") + '">');
 </script>
 <title>Double Joker Pai Gow Poker — ZFX Gaming</title>
-<meta name="description" content="Double Joker Pai Gow Poker. An original Pai Gow Poker variation by Brandon Zyxnfryx, distributed by INAG.">
+<meta name="description" content="Double Joker Pai Gow Poker. A 54-card Pai Gow Poker variation by Brandon Zyxnfryx, distributed by INAG.">
 <meta name="theme-color" content="#110d0b">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://zyxnfryx.github.io/zfxgames-site/double-joker-pai-gow-poker.html">
@@ -30,7 +30,7 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
     <span class="visually-hidden">Menu</span>
   </button>
   <nav id="site-nav" class="nav-links" aria-label="Primary">
-    <a href="./#mobile">Mobile Games</a>
+    <a href="./#mobile">Mobile &amp; Utilities</a>
     <a href="./#kids">Kid-Friendly Apps</a>
     <a href="./#table">Casino Table Games</a>
     <a href="./#contact">Contact</a>
@@ -46,7 +46,7 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
         <span class="badge casino">Pai Gow variation</span>
       </p>
       <h1>Double Joker Pai Gow Poker</h1>
-      <p class="lead">Played with a 54-card deck containing two Jokers. Distributed by INAG.</p>
+      <p class="lead">A 54-card deck: 52 standard cards plus 2 semi-wild Pai Gow Jokers. Distributed by INAG.</p>
       <p class="links">
         <a class="btn gold" href="https://www.inag11.com/double-joker-pai-gow-poker">Licensing &amp; details via INAG</a>
       </p>
@@ -54,25 +54,63 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
   </section>
 
   <div class="product-body">
-    <p>The dealer must have a pair to qualify and sets their hand exposed before the player. A dealer hand of Four of a Kind or better can trigger a Premium Bonus. Two optional side bets: the Big Hand Bonus and the Joker Bonus.</p>
     <div class="rules">
       <section class="rule-card">
-        <h2>Table notes</h2>
+        <h2>Hand setting</h2>
         <ul>
-          <li>54-card deck with two Jokers</li>
-          <li>Dealer needs a pair to qualify</li>
-          <li>Dealer sets the hand exposed before the player</li>
-          <li>Four of a Kind or better can trigger a Premium Bonus</li>
+          <li>Player and dealer each receive 7 cards.</li>
+          <li>Each hand is split into a 5-card high hand and a 2-card low hand.</li>
+          <li>The low hand cannot outrank the high hand.</li>
+          <li>Beat the dealer on both hands for even money. A split pushes.</li>
         </ul>
       </section>
       <section class="rule-card">
-        <h2>Optional side bets</h2>
+        <h2>Jokers and ranking</h2>
         <ul>
-          <li>Big Hand Bonus</li>
-          <li>Joker Bonus</li>
+          <li>Two Jokers instead of one.</li>
+          <li>Jokers count as an Ace unless completing a straight, flush, or straight flush.</li>
+          <li>A-2-3-4-5 is the second-highest straight and straight flush.</li>
+          <li>Five Aces is the highest high hand, beating a Royal Flush.</li>
+          <li>Up to 6 Aces are possible in 7 cards.</li>
         </ul>
       </section>
     </div>
+
+    <div class="rules">
+      <section class="rule-card">
+        <h2>Dealer qualification</h2>
+        <ul>
+          <li>The dealer qualifies with at least a pair or a straight.</li>
+          <li>A joker-assisted pair or straight counts.</li>
+          <li>If the dealer does not qualify, the main wager pushes.</li>
+        </ul>
+      </section>
+      <section class="rule-card">
+        <h2>Joker Bonus</h2>
+        <ul>
+          <li>Hit rate: 25.93%.</li>
+          <li>2 Jokers in the player’s hand pays 15:1.</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="rule-card wide-rule">
+      <h2>Big Hand Bonus payouts</h2>
+      <table class="payouts">
+        <thead><tr><th>Hand</th><th>Pays</th></tr></thead>
+        <tbody>
+          <tr><td>6 Aces</td><td>5,888:1</td></tr>
+          <tr><td>7-Card Straight Flush</td><td>888:1</td></tr>
+          <tr><td>5 Aces</td><td>500:1</td></tr>
+          <tr><td>Royal Flush</td><td>150:1</td></tr>
+          <tr><td>Straight Flush</td><td>60:1</td></tr>
+          <tr><td>4 of a Kind</td><td>40:1</td></tr>
+          <tr><td>Full House</td><td>6:1</td></tr>
+          <tr><td>Flush</td><td>4:1</td></tr>
+        </tbody>
+      </table>
+    </section>
+
     <p class="links">
       <a class="btn" href="https://www.inag11.com/double-joker-pai-gow-poker">Licensing &amp; details via INAG</a>
       <a class="btn ghost" href="./#table">Back to table games</a>
