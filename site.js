@@ -27,6 +27,11 @@
     });
   }
 
+  var newsLink = document.querySelector('.nav-links a[href="news.html"]');
+  if (newsLink && /(?:^|\/)news\.html$/.test(location.pathname)) {
+    newsLink.setAttribute("aria-current", "page");
+  }
+
   var sectionIds = ["mobile-games", "kids", "casino-games", "contact"];
   var navLinks = Array.prototype.slice.call(
     document.querySelectorAll('.nav-links a[href*="#"]')
