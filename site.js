@@ -27,7 +27,7 @@
     });
   }
 
-  var sectionIds = ["mobile", "kids", "table", "contact"];
+  var sectionIds = ["mobile-games", "kids", "casino-games", "contact"];
   var navLinks = Array.prototype.slice.call(
     document.querySelectorAll('.nav-links a[href*="#"]')
   );

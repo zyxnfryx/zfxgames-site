@@ -2,6 +2,15 @@
 
 Approval list for Brandon. Nothing in this file has been applied. This pull request does not add a `CNAME` file, does not change GoDaddy, and does not change GitHub Pages settings.
 
+## Go-Live Cutover Checklist
+
+Perform these flips only after Brandon approves DNS cutover. Until then the site stays on staging: every HTML page keeps `<meta name="robots" content="noindex">`, there is no `CNAME` file, and canonical / `og:url` / `og:image` / JSON-LD URLs stay on `https://zyxnfryx.github.io/zfxgames-site/`.
+
+1. Remove `<meta name="robots" content="noindex">` from `index.html`, `ultimate-2-card-war.html`, and `double-joker-pai-gow-poker.html`. Leave `noindex` on `404.html`.
+2. Flip canonical, `og:url`, `og:image`, `twitter:image`, and JSON-LD `url` / `logo` values from `https://zyxnfryx.github.io/zfxgames-site/` to `https://zfxgames.com/`. Point share images at `https://zfxgames.com/assets/og-card.png`.
+3. Add a root `CNAME` file whose entire contents are `zfxgames.com`.
+4. Apply the GoDaddy DNS records in this file (apex `A` / optional `AAAA`, replace the `www` `CNAME`). Keep the Google Workspace `MX` records intact. Do not edit mail `MX` or the apex Google site-verification `TXT`.
+
 Checked 2026-12-03 at 02:33–02:38 UTC with `dig` (system resolver) and `curl`. Nameservers stay on GoDaddy: `ns75.domaincontrol.com` and `ns76.domaincontrol.com`. This is not a nameserver move.
 
 GitHub Pages addresses below were checked the same day against the current doc:
@@ -207,7 +216,7 @@ After HTTPS on `https://zfxgames.com/` works, update these in `index.html` from 
 
 - `<link rel="canonical">`
 - `og:url`
-- `og:image` and `twitter:image` (`/img/zfx-logo.png` on that host)
+- `og:image` and `twitter:image` (`/assets/og-card.png` on that host)
 - the `url` and `logo` fields in the JSON-LD block
 
 They stay on the `github.io` URL in this pull request because `zfxgames.com` still forwards to INAG. Social previews should not be sent through that forward.

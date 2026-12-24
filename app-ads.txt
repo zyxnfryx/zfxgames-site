@@ -1,0 +1,4 @@
+# app-ads.txt for ZFX Gaming LLC
+OWNERDOMAIN=zfxgames.com
+ironsrc.com, 684403, DIRECT
+unity.com, 4018615, DIRECT, 96cabb5fbdde37a7
