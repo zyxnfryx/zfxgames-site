@@ -226,7 +226,7 @@ p { margin: 0 0 1rem; }
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  padding: 0 0.7rem;
+  padding: 0 0.62rem;
   color: rgba(247, 241, 232, 0.86);
   text-decoration: none;
   font-weight: 600;
@@ -348,6 +348,7 @@ p { margin: 0 0 1rem; }
 .sec,
 .hero,
 .product-hero,
+.news-hero,
 #casino-capitalist,
 #flock-five,
 #firefly-link,
@@ -357,7 +358,8 @@ p { margin: 0 0 1rem; }
 #mobile-games,
 #casino-games,
 #mobile,
-#table {
+#table,
+#updates {
   scroll-margin-top: calc(var(--header-h) + 0.85rem);
 }
 .anchor-alias {
@@ -860,6 +862,150 @@ a.small {
 }
 .payouts th { color: var(--muted); font-weight: 600; }
 
+/* Homepage studio updates strip */
+.updates-strip {
+  padding-top: 2.35rem;
+  padding-bottom: 2.5rem;
+}
+.updates-strip .sec-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.85rem 1.25rem;
+  margin-bottom: 1.15rem;
+}
+.updates-strip .sec-head h2 { margin-bottom: 0; }
+.updates-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 1.1rem;
+  margin: 0;
+}
+.updates-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.updates-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+.update-teaser {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 1.05rem 1.05rem 0.95rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+}
+.update-teaser h3 {
+  font-size: 1.12rem;
+  margin-bottom: 0.45rem;
+}
+.update-teaser p {
+  margin: 0 0 0.85rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.update-teaser .links { margin-top: auto; }
+.update-teaser .btn {
+  min-height: 40px;
+  padding: 0.35rem 0.8rem;
+  font-size: 0.86rem;
+}
+
+.update-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.65rem;
+  margin: 0 0 0.7rem;
+}
+.update-meta time {
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.cat-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.5rem;
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.cat-pill.studio { background: var(--gold-soft); color: #6a4e22; }
+.cat-pill.on-x { background: var(--red-soft); color: var(--red-dark); }
+.cat-pill.milestone { background: #e4efe8; color: #215544; }
+
+/* News page */
+.news-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 2.7rem 1.25rem 2.35rem;
+  background:
+    radial-gradient(ellipse at 12% 88%, rgba(166, 124, 61, 0.16) 0%, transparent 42%),
+    radial-gradient(ellipse at 92% 8%, rgba(166, 124, 61, 0.14) 0%, transparent 38%),
+    linear-gradient(180deg, var(--hero) 0%, var(--hero-2) 100%);
+  color: var(--cream);
+}
+.news-hero::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(196, 164, 106, 0.55), transparent);
+}
+.news-hero-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+.news-hero h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: #fff;
+  margin-bottom: 0.55rem;
+}
+.news-hero .lead {
+  color: rgba(247, 241, 232, 0.82);
+  max-width: 38rem;
+}
+.news-hero a:not(.btn) { color: #f0d7a4; }
+.news-hero a:not(.btn):hover { color: #fff; }
+.news-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 1.25rem 0 0;
+}
+.news-list {
+  padding-top: 2.2rem;
+}
+.update-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.25rem 1.15rem;
+  box-shadow: var(--shadow);
+}
+.update-card + .update-card { margin-top: 0.95rem; }
+.update-card h3 { font-size: clamp(1.28rem, 2.6vw, 1.55rem); }
+.update-card > p { margin: 0 0 1rem; }
+
 /* 404 */
 body.page-404 {
   min-height: 100vh;
@@ -929,6 +1075,7 @@ body.page-404 main { flex: 1 0 auto; }
   .product { grid-template-columns: 1fr; }
   .product-hero-art { grid-template-columns: 1fr; }
   .product-hero-art .product-logo { width: min(220px, 70vw); }
+  .updates-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 860px) {
@@ -963,6 +1110,8 @@ body.page-404 main { flex: 1 0 auto; }
     border-radius: 20px;
   }
   .sec { padding: 2.5rem 1rem calc(var(--header-h) + 1.4rem); }
+  .updates-strip { padding-top: 1.9rem; padding-bottom: 2rem; }
+  .news-hero { padding: 2.15rem 1rem 1.9rem; }
   .grid,
   .grid.two,
   .grid.four { grid-template-columns: 1fr; }
