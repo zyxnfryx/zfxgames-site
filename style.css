@@ -180,6 +180,8 @@ p { margin: 0 0 1rem; }
   width: 32px;
   height: 32px;
   border-radius: 8px;
+  background: #f7f3eb;
+  box-shadow: 0 0 0 1px rgba(196, 164, 106, 0.5);
 }
 
 .nav-toggle {
@@ -243,8 +245,8 @@ p { margin: 0 0 1rem; }
   overflow: hidden;
   padding: 3.4rem 1.25rem 3.1rem;
   background:
-    radial-gradient(ellipse at 50% -10%, rgba(154, 44, 48, 0.38) 0%, transparent 52%),
-    radial-gradient(ellipse at 90% 80%, rgba(166, 124, 61, 0.16) 0%, transparent 42%),
+    radial-gradient(ellipse at 8% 92%, rgba(166, 124, 61, 0.16) 0%, transparent 40%),
+    radial-gradient(ellipse at 94% 10%, rgba(166, 124, 61, 0.12) 0%, transparent 36%),
     linear-gradient(180deg, var(--hero) 0%, var(--hero-2) 100%);
   color: var(--cream);
   text-align: center;
@@ -269,9 +271,18 @@ p { margin: 0 0 1rem; }
 }
 
 .logo-wrap {
-  max-width: min(420px, 86vw);
-  margin: 0 auto 0.85rem;
+  max-width: min(468px, 90vw);
+  margin: 0 auto 1rem;
+  padding: 1.15rem 1.3rem 1.05rem;
+  background: linear-gradient(180deg, #fbf7f0 0%, #f7f3eb 100%);
+  border: 1px solid rgba(196, 164, 106, 0.52);
+  border-radius: 24px;
+  box-shadow:
+    0 22px 48px rgba(0, 0, 0, 0.38),
+    0 0 0 1px rgba(247, 243, 235, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.86);
 }
+.logo-wrap picture,
 .logo-wrap img { width: 100%; }
 
 .tag {
@@ -946,6 +957,11 @@ body.page-404 main { flex: 1 0 auto; }
 @media (max-width: 640px) {
   :root { --header-h: 4.05rem; }
   .hero { padding: 2.4rem 1rem 2.3rem; }
+  .logo-wrap {
+    max-width: min(420px, 92vw);
+    padding: 0.9rem 0.95rem 0.8rem;
+    border-radius: 20px;
+  }
   .sec { padding: 2.5rem 1rem calc(var(--header-h) + 1.4rem); }
   .grid,
   .grid.two,
