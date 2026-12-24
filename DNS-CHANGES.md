@@ -6,7 +6,7 @@ Approval list for Brandon. Nothing in this file has been applied. This pull requ
 
 Perform these flips only after Brandon approves DNS cutover. Until then the site stays on staging: every HTML page keeps `<meta name="robots" content="noindex">`, there is no `CNAME` file, and canonical / `og:url` / `og:image` / JSON-LD URLs stay on `https://zyxnfryx.github.io/zfxgames-site/`.
 
-1. Remove `<meta name="robots" content="noindex">` from `index.html`, `ultimate-2-card-war.html`, and `double-joker-pai-gow-poker.html`. Leave `noindex` on `404.html`.
+1. Remove `<meta name="robots" content="noindex">` from `index.html`, `news.html`, `ultimate-2-card-war.html`, and `double-joker-pai-gow-poker.html`. Leave `noindex` on `404.html`.
 2. Flip canonical, `og:url`, `og:image`, `twitter:image`, and JSON-LD `url` / `logo` values from `https://zyxnfryx.github.io/zfxgames-site/` to `https://zfxgames.com/`. Point share images at `https://zfxgames.com/assets/og-card.png`.
 3. Add a root `CNAME` file whose entire contents are `zfxgames.com`.
 4. Apply the GoDaddy DNS records in this file (apex `A` / optional `AAAA`, replace the `www` `CNAME`). Keep the Google Workspace `MX` records intact. Do not edit mail `MX` or the apex Google site-verification `TXT`.
