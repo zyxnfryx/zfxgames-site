@@ -75,14 +75,12 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
 <main id="main">
   <section class="hero" id="top">
     <div class="hero-inner">
-      <p class="eyebrow">Las Vegas studio</p>
       <h1 class="logo-wrap">
         <picture>
           <source srcset="img/zfx-logo.webp" type="image/webp">
           <img src="img/zfx-logo.png" alt="ZFX Gaming" width="1000" height="427">
         </picture>
       </h1>
-      <p class="tag">Games from Las Vegas</p>
       <p class="sub">ZFX Gaming LLC · Las Vegas, Nevada</p>
       <p class="hero-lead">Mobile games and utilities, kid-friendly apps, and original casino table games from the studio of Brandon Zyxnfryx.</p>
       <div class="hero-jumps">
@@ -105,38 +103,41 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
       </p>
     </div>
     <div class="updates-grid">
-      <article class="update-teaser">
+      <article class="update-teaser stretch-card">
         <div class="update-meta">
           <time datetime="2026-12-23">Dec 23, 2026</time>
-          <span class="cat-pill studio">Studio</span>
+          <span class="cat-label">Studio</span>
         </div>
-        <h3>Nine-App Portfolio &amp; Public TestFlight Betas Open</h3>
+        <h3><a class="stretch-link" href="news.html#nine-app-portfolio">Nine-App Portfolio &amp; Public TestFlight Betas Open</a></h3>
         <p>Nine phone apps sit alongside two original casino table games. Public TestFlight betas are open for Flock Five and Shanghai Rummy.</p>
         <p class="links">
           <a class="btn" href="news.html#nine-app-portfolio">Join TestFlight</a>
         </p>
+        <span class="card-cue" aria-hidden="true">›</span>
       </article>
-      <article class="update-teaser">
+      <article class="update-teaser stretch-card">
         <div class="update-meta">
           <time datetime="2026-12-22">Dec 22, 2026</time>
-          <span class="cat-pill on-x">On X</span>
+          <span class="cat-label">On X</span>
         </div>
-        <h3>Mapping Our AI Agent Swarm as an RPG Skill Tree</h3>
+        <h3><a class="stretch-link" href="https://x.com/ZfxGaming/status/2135565888443367678">Mapping Our AI Agent Swarm as an RPG Skill Tree</a></h3>
         <p>A behind-the-scenes look on @ZfxGaming: the studio's AI agent swarm mapped across four RPG-style branches.</p>
         <p class="links">
           <a class="btn" href="https://x.com/ZfxGaming/status/2135565888443367678">View on X</a>
         </p>
+        <span class="card-cue" aria-hidden="true">›</span>
       </article>
-      <article class="update-teaser">
+      <article class="update-teaser stretch-card">
         <div class="update-meta">
           <time datetime="2026-12-19">Dec 19, 2026</time>
-          <span class="cat-pill on-x">On X</span>
+          <span class="cat-label">On X</span>
         </div>
-        <h3>Testing AI Game Theory at the Card Table</h3>
+        <h3><a class="stretch-link" href="https://x.com/ZfxGaming/status/2134508367028834419">Testing AI Game Theory at the Card Table</a></h3>
         <p>A live card match with Grok Bot to test AI decision-making and game theory — and a Game 1 win for the bot.</p>
         <p class="links">
           <a class="btn" href="https://x.com/ZfxGaming/status/2134508367028834419">View on X</a>
         </p>
+        <span class="card-cue" aria-hidden="true">›</span>
       </article>
     </div>
   </section>
@@ -149,7 +150,7 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
         Division
       </p>
       <h2>Mobile Games &amp; Utilities</h2>
-      <p class="lead">Five phone apps from the studio. Jump into a public beta when one is open.</p>
+      <p class="lead">Jump into a public beta when one is open.</p>
     </div>
 
     <article class="card featured" id="flock-five">
@@ -185,10 +186,7 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
       <article class="card" id="casino-capitalist">
         <div class="card-top">
           <img class="app-icon" src="assets/games/casino-capitalist.webp" alt="" width="64" height="64">
-          <p class="status">
-            <span class="badge adult">Adult</span>
-            <span class="badge soon">In development</span>
-          </p>
+          <p class="status-meta">Adult · In development</p>
         </div>
         <h3>Ca$ino Capitali$t</h3>
         <p class="meta">Casino games with a capitalism twist</p>
@@ -208,10 +206,7 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
       <article class="card">
         <div class="card-top">
           <img class="app-icon" src="assets/games/dungeon-duels.webp" alt="" width="64" height="64">
-          <p class="status">
-            <span class="badge mixed">All ages</span>
-            <span class="badge soon">In development</span>
-          </p>
+          <p class="status-meta">All ages · In development</p>
         </div>
         <h3>Dungeon Duels</h3>
         <p class="meta">All-ages 3D tactical RPG</p>
@@ -222,7 +217,7 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
         <div class="card-top">
           <img class="app-icon" src="assets/games/shanghai-rummy.webp" alt="" width="64" height="64">
           <p class="status">
-            <span class="badge soon">Working title</span>
+            <span class="status-meta">Working title</span>
             <span class="badge beta">Beta</span>
           </p>
         </div>
@@ -269,10 +264,7 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
               <text x="64" y="63" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#3a2418">T</text>
             </svg>
           </span>
-          <p class="status">
-            <span class="badge soon">Utility</span>
-            <span class="badge soon">In development</span>
-          </p>
+          <p class="status-meta">Utility · In development</p>
         </div>
         <h3>Typewriter Keys</h3>
         <p class="meta">iPhone and iPad keyboard extension</p>
@@ -290,16 +282,12 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
           Division
         </p>
         <h2>Kid-Friendly Apps</h2>
-        <p class="lead">Four family-friendly games from the studio.</p>
       </div>
       <div class="grid four">
         <article class="card">
           <div class="card-top">
             <img class="app-icon" src="assets/games/crumbs.webp" alt="" width="64" height="64">
-            <p class="status">
-              <span class="badge kids">Kid-friendly</span>
-              <span class="badge soon">In development</span>
-            </p>
+            <p class="status-meta">In development</p>
           </div>
           <h3>Crumbs</h3>
           <p class="meta">Microgame collection</p>
@@ -314,10 +302,7 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
         <article class="card">
           <div class="card-top">
             <img class="app-icon" src="assets/games/lot-loop.webp" alt="" width="64" height="64">
-            <p class="status">
-              <span class="badge kids">Kid-friendly</span>
-              <span class="badge soon">In development</span>
-            </p>
+            <p class="status-meta">In development</p>
           </div>
           <h3>Lot Loop</h3>
           <p class="meta">Portrait car-matching puzzle</p>
@@ -332,10 +317,7 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
         <article class="card">
           <div class="card-top">
             <img class="app-icon" src="assets/games/stress-relief.webp" alt="" width="64" height="64">
-            <p class="status">
-              <span class="badge kids">Kid-friendly</span>
-              <span class="badge soon">In development</span>
-            </p>
+            <p class="status-meta">In development</p>
           </div>
           <h3>Stress Relief: Car Washes and More</h3>
           <p class="meta">Car wash and stress relief</p>
@@ -350,11 +332,7 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
         <article class="card" id="firefly-link">
           <div class="card-top">
             <img class="app-icon" src="assets/games/firefly-link.webp" alt="" width="64" height="64">
-            <p class="status firefly-badges">
-              <span class="badge kids">Kid-friendly</span>
-              <span class="badge soon">Working title</span>
-              <span class="badge soon">In development</span>
-            </p>
+            <p class="status-meta">Working title · In development</p>
           </div>
           <h3>Firefly Link</h3>
           <p class="meta">Meadow connect-and-clear puzzle</p>
@@ -377,19 +355,12 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
         <p class="trial-note">Casino-curious? Jump into the ZFX apps through <a href="#casino-capitalist">Ca$ino Capitali$t</a>. Players and operators can try Ultimate 2 Card War and Double Joker Pai Gow Poker there with demo credits and no real-money wagering.</p>
       </div>
 
-      <article class="product">
+      <article class="product stretch-card">
         <div class="product-copy">
-          <p class="status">
-            <span class="badge casino">Casino floor</span>
-            <span class="badge casino">Since 2019 · formerly 21STUD</span>
-          </p>
-          <h3>Ultimate 2 Card War</h3>
+          <p class="status-meta">Since 2019 · formerly 21STUD</p>
+          <h3><a class="stretch-link" href="ultimate-2-card-war.html">Ultimate 2 Card War</a></h3>
           <p class="meta">2-card table game</p>
-          <ul class="cred-badges">
-            <li>GLI Certified (Nevada Standards)</li>
-            <li>Patented Solution</li>
-            <li>GTGC Best New Table Game · 2nd Place (June 2022)</li>
-          </ul>
+          <p class="cred-line">GLI Certified to Nevada Standards · GTGC Best New Table Game 2nd Place · June 2022 · US Patent 10,878,664</p>
           <p>A fast 2-card casino table game blending Blackjack-style totals with Casino War speed. No player decisions after betting. A 21 or a pair of Aces pays 3:2; otherwise a higher 2-card total than the dealer pays even money. Non-Blackjack ties lose to the dealer.</p>
           <p class="quote">“No hits, no splits… two cards — that’s it!”</p>
           <p class="links">
@@ -400,6 +371,7 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
             <a class="small" href="https://www.inag11.com/black-jack-style-games-21-stud">21STUD rules &amp; demo</a>
           </p>
         </div>
+        <span class="card-cue" aria-hidden="true">›</span>
         <div class="product-panel">
           <img class="product-logo" src="assets/games/ultimate-2-card-war-logo.webp" alt="Ultimate 2 Card War logo" width="640" height="611">
           <ul class="stat-list">
@@ -410,13 +382,10 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
         </div>
       </article>
 
-      <article class="product">
+      <article class="product stretch-card">
         <div class="product-copy">
-          <p class="status">
-            <span class="badge casino">Casino floor</span>
-            <span class="badge casino">Pai Gow variation</span>
-          </p>
-          <h3>Double Joker Pai Gow Poker</h3>
+          <p class="status-meta">Pai Gow variation</p>
+          <h3><a class="stretch-link" href="double-joker-pai-gow-poker.html">Double Joker Pai Gow Poker</a></h3>
           <p class="meta">54-card deck with two Jokers</p>
           <p>Played with a 54-card deck: 52 standard cards plus 2 semi-wild Pai Gow Jokers. Each player and the dealer receive 7 cards, split into a 5-card high hand and a 2-card low hand. The low hand cannot outrank the high hand. Side bets: Big Hand Bonus and Joker Bonus.</p>
           <p class="links">
@@ -424,6 +393,7 @@ document.write('<base href="' + ((location.pathname === "/zfxgames-site" || loca
             <a class="btn ghost-gold" href="double-joker-pai-gow-poker.html">Game details</a>
           </p>
         </div>
+        <span class="card-cue" aria-hidden="true">›</span>
         <div class="product-panel felt-panel">
           <img class="product-logo wide" src="assets/games/double-joker-pai-gow-poker-logo.webp" alt="Double Joker Pai Gow Poker logo" width="640" height="386">
           <img class="felt-art" src="assets/games/double-joker-pai-gow-poker-felt.webp" alt="Double Joker Pai Gow Poker table felt layout" width="1200" height="800">
